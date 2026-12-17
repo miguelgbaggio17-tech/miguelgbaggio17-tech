@@ -1,13 +1,13 @@
 # Olá, meu nome é Miguel Baggio 👋
 
-Sou estudante do 3° ano do Ensino Médio no IFRS - Campus BG. Estudo informática para Internet
-
+Sou ex-aluno do IFRS - Campus BG. Estudo tecnologia e programação
 ## Habilidades
 - **JavaScript**
 - **PHP**
+- **Laravel**
+- **TypeScript e React**
 - **HTML, CSS e Tailwind**
-- **aprendendo Laravel**
-- **aprendendo TypeScript e React**
+
 
 Tenho grande interesse na área e gosto muito de aprender constantemente.
 
