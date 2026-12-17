@@ -1,6 +1,6 @@
 # Olá, meu nome é Miguel Baggio 👋
 
-Sou ex-aluno do IFRS - Campus BG. Estudo tecnologia e programação
+Estudo tecnologia e programação
 ## Habilidades
 - **JavaScript**
 - **PHP**
